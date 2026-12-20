@@ -1,0 +1,931 @@
+{
+  "version": 1,
+  "decks": [
+    {
+      "id": "tarot",
+      "title": "Tarot",
+      "source": "https://dusitamlinh.blogspot.com/2026/12/78-la-bai-tarot-bam-vao-tung-la-e-hoc.html",
+      "cards": [
+        {
+          "id": "tarot-m00",
+          "order": "00",
+          "title": "The Fool",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-fool-y-nghia-la-bai-tarot.html",
+          "path": "tarot-m00.jpg"
+        },
+        {
+          "id": "tarot-m01",
+          "order": "01",
+          "title": "The Magician",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-magician-y-nghia-la-bai.html",
+          "path": "tarot-m01.jpg"
+        },
+        {
+          "id": "tarot-m02",
+          "order": "02",
+          "title": "The High Priestess",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-high-priestess-y-nghia-la-bai.html",
+          "path": "tarot-m02.jpg"
+        },
+        {
+          "id": "tarot-m03",
+          "order": "03",
+          "title": "The Empress",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-empress-y-nghia-la-bai.html",
+          "path": "tarot-m03.jpg"
+        },
+        {
+          "id": "tarot-m04",
+          "order": "04",
+          "title": "The Emperor",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-emperor-y-nghia-la-bai.html",
+          "path": "tarot-m04.jpg"
+        },
+        {
+          "id": "tarot-m05",
+          "order": "05",
+          "title": "The Hierophant",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-hierophant-y-nghia-la-bai.html",
+          "path": "tarot-m05.jpg"
+        },
+        {
+          "id": "tarot-m06",
+          "order": "06",
+          "title": "The Lovers",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-lovers-y-nghia-la-bai.html",
+          "path": "tarot-m06.jpg"
+        },
+        {
+          "id": "tarot-m07",
+          "order": "07",
+          "title": "The Chariot",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-chariot-y-nghia-la-bai.html",
+          "path": "tarot-m07.jpg"
+        },
+        {
+          "id": "tarot-m08",
+          "order": "08",
+          "title": "Strength",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/strength-y-nghia-la-bai.html",
+          "path": "tarot-m08.jpg"
+        },
+        {
+          "id": "tarot-m09",
+          "order": "09",
+          "title": "The Hermit",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-hermit-y-nghia-la-bai.html",
+          "path": "tarot-m09.jpg"
+        },
+        {
+          "id": "tarot-m10",
+          "order": "10",
+          "title": "Wheel of Fortune",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/wheel-of-fortune-y-nghia-la-bai.html",
+          "path": "tarot-m10.jpg"
+        },
+        {
+          "id": "tarot-m11",
+          "order": "11",
+          "title": "Justice",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/justice-y-nghia-la-bai.html",
+          "path": "tarot-m11.jpg"
+        },
+        {
+          "id": "tarot-m12",
+          "order": "12",
+          "title": "The Hanged Man",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-hanged-man-y-nghia-la-bai.html",
+          "path": "tarot-m12.jpg"
+        },
+        {
+          "id": "tarot-m13",
+          "order": "13",
+          "title": "Death",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/death-y-nghia-la-bai.html",
+          "path": "tarot-m13.jpg"
+        },
+        {
+          "id": "tarot-m14",
+          "order": "14",
+          "title": "Temperance",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/temperance-y-nghia-la-bai.html",
+          "path": "tarot-m14.jpg"
+        },
+        {
+          "id": "tarot-m15",
+          "order": "15",
+          "title": "The Devil",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-devil-y-nghia-la-bai.html",
+          "path": "tarot-m15.jpg"
+        },
+        {
+          "id": "tarot-m16",
+          "order": "16",
+          "title": "The Tower",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-tower-y-nghia-la-bai.html",
+          "path": "tarot-m16.jpg"
+        },
+        {
+          "id": "tarot-m17",
+          "order": "17",
+          "title": "The Star",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-star-y-nghia-la-bai.html",
+          "path": "tarot-m17.jpg"
+        },
+        {
+          "id": "tarot-m18",
+          "order": "18",
+          "title": "The Moon",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-moon-y-nghia-la-bai.html",
+          "path": "tarot-m18.jpg"
+        },
+        {
+          "id": "tarot-m19",
+          "order": "19",
+          "title": "The Sun",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-sun-y-nghia-la-bai.html",
+          "path": "tarot-m19.jpg"
+        },
+        {
+          "id": "tarot-m20",
+          "order": "20",
+          "title": "Judgement",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/judgement-y-nghia-la-bai.html",
+          "path": "tarot-m20.jpg"
+        },
+        {
+          "id": "tarot-m21",
+          "order": "21",
+          "title": "The World",
+          "alias": null,
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/the-world-y-nghia-la-bai.html",
+          "path": "tarot-m21.jpg"
+        },
+        {
+          "id": "tarot-p01",
+          "order": null,
+          "title": "Ace of Pentacles",
+          "alias": "Át Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ace-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p01.jpg"
+        },
+        {
+          "id": "tarot-p02",
+          "order": null,
+          "title": "Two of Pentacles",
+          "alias": "Hai Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/two-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p02.jpg"
+        },
+        {
+          "id": "tarot-p03",
+          "order": null,
+          "title": "Three of Pentacles",
+          "alias": "Ba Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/three-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p03.jpg"
+        },
+        {
+          "id": "tarot-p04",
+          "order": null,
+          "title": "Four of Pentacles",
+          "alias": "Bốn Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/four-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p04.jpg"
+        },
+        {
+          "id": "tarot-p05",
+          "order": null,
+          "title": "Five of Pentacles",
+          "alias": "Năm Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/five-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p05.jpg"
+        },
+        {
+          "id": "tarot-p06",
+          "order": null,
+          "title": "Six of Pentacles",
+          "alias": "Sáu Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/six-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p06.jpg"
+        },
+        {
+          "id": "tarot-p07",
+          "order": null,
+          "title": "Seven of Pentacles",
+          "alias": "Bảy Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/seven-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p07.jpg"
+        },
+        {
+          "id": "tarot-p08",
+          "order": null,
+          "title": "Eight of Pentacles",
+          "alias": "Tám Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/eight-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p08.jpg"
+        },
+        {
+          "id": "tarot-p09",
+          "order": null,
+          "title": "Nine of Pentacles",
+          "alias": "Chín Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/nine-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p09.jpg"
+        },
+        {
+          "id": "tarot-p10",
+          "order": null,
+          "title": "Ten of Pentacles",
+          "alias": "Mười Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ten-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p10.jpg"
+        },
+        {
+          "id": "tarot-p11",
+          "order": null,
+          "title": "Page of Pentacles",
+          "alias": "Tiểu đồng Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/page-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p11.jpg"
+        },
+        {
+          "id": "tarot-p12",
+          "order": null,
+          "title": "Knight of Pentacles",
+          "alias": "Hiệp sĩ Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/knight-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p12.jpg"
+        },
+        {
+          "id": "tarot-p13",
+          "order": null,
+          "title": "Queen of Pentacles",
+          "alias": "Nữ hoàng Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/queen-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p13.jpg"
+        },
+        {
+          "id": "tarot-p14",
+          "order": null,
+          "title": "King of Pentacles",
+          "alias": "Nhà vua Tiền",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/king-of-pentacles-y-nghia-la-bai.html",
+          "path": "tarot-p14.jpg"
+        },
+        {
+          "id": "tarot-c01",
+          "order": null,
+          "title": "Ace of Cups",
+          "alias": "Át Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ace-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c01.jpg"
+        },
+        {
+          "id": "tarot-c02",
+          "order": null,
+          "title": "Two of Cups",
+          "alias": "Hai Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/two-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c02.jpg"
+        },
+        {
+          "id": "tarot-c03",
+          "order": null,
+          "title": "Three of Cups",
+          "alias": "Ba Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/three-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c03.jpg"
+        },
+        {
+          "id": "tarot-c04",
+          "order": null,
+          "title": "Four of Cups",
+          "alias": "Bốn Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/four-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c04.jpg"
+        },
+        {
+          "id": "tarot-c05",
+          "order": null,
+          "title": "Five of Cups",
+          "alias": "Năm Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/five-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c05.jpg"
+        },
+        {
+          "id": "tarot-c06",
+          "order": null,
+          "title": "Six of Cups",
+          "alias": "Sáu Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/six-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c06.jpg"
+        },
+        {
+          "id": "tarot-c07",
+          "order": null,
+          "title": "Seven of Cups",
+          "alias": "Bảy Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/seven-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c07.jpg"
+        },
+        {
+          "id": "tarot-c08",
+          "order": null,
+          "title": "Eight of Cups",
+          "alias": "Tám Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/eight-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c08.jpg"
+        },
+        {
+          "id": "tarot-c09",
+          "order": null,
+          "title": "Nine of Cups",
+          "alias": "Chín Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/nine-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c09.jpg"
+        },
+        {
+          "id": "tarot-c10",
+          "order": null,
+          "title": "Ten of Cups",
+          "alias": "Mười Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ten-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c10.jpg"
+        },
+        {
+          "id": "tarot-c11",
+          "order": null,
+          "title": "Page of Cups",
+          "alias": "Tiểu đồng Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/page-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c11.jpg"
+        },
+        {
+          "id": "tarot-c12",
+          "order": null,
+          "title": "Knight of Cups",
+          "alias": "Hiệp sĩ Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/knight-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c12.jpg"
+        },
+        {
+          "id": "tarot-c13",
+          "order": null,
+          "title": "Queen of Cups",
+          "alias": "Nữ hoàng Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/queen-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c13.jpg"
+        },
+        {
+          "id": "tarot-c14",
+          "order": null,
+          "title": "King of Cups",
+          "alias": "Nhà vua Ly",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/king-of-cups-y-nghia-la-bai.html",
+          "path": "tarot-c14.jpg"
+        },
+        {
+          "id": "tarot-s01",
+          "order": null,
+          "title": "Ace of Swords",
+          "alias": "Át Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ace-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s01.jpg"
+        },
+        {
+          "id": "tarot-s02",
+          "order": null,
+          "title": "Two of Swords",
+          "alias": "Hai Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/two-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s02.jpg"
+        },
+        {
+          "id": "tarot-s03",
+          "order": null,
+          "title": "Three of Swords",
+          "alias": "Ba Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/three-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s03.jpg"
+        },
+        {
+          "id": "tarot-s04",
+          "order": null,
+          "title": "Four of Swords",
+          "alias": "Bốn Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/four-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s04.jpg"
+        },
+        {
+          "id": "tarot-s05",
+          "order": null,
+          "title": "Five of Swords",
+          "alias": "Năm Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/five-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s05.jpg"
+        },
+        {
+          "id": "tarot-s06",
+          "order": null,
+          "title": "Six of Swords",
+          "alias": "Sáu Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/six-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s06.jpg"
+        },
+        {
+          "id": "tarot-s07",
+          "order": null,
+          "title": "Seven of Swords",
+          "alias": "Bảy Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/seven-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s07.jpg"
+        },
+        {
+          "id": "tarot-s08",
+          "order": null,
+          "title": "Eight of Swords",
+          "alias": "Tám Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/eight-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s08.jpg"
+        },
+        {
+          "id": "tarot-s09",
+          "order": null,
+          "title": "Nine of Swords",
+          "alias": "Chín Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/nine-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s09.jpg"
+        },
+        {
+          "id": "tarot-s10",
+          "order": null,
+          "title": "Ten of Swords",
+          "alias": "Mười Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ten-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s10.jpg"
+        },
+        {
+          "id": "tarot-s11",
+          "order": null,
+          "title": "Page of Swords",
+          "alias": "Tiểu đồng Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/page-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s11.jpg"
+        },
+        {
+          "id": "tarot-s12",
+          "order": null,
+          "title": "Knight of Swords",
+          "alias": "Hiệp sĩ Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/knight-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s12.jpg"
+        },
+        {
+          "id": "tarot-s13",
+          "order": null,
+          "title": "Queen of Swords",
+          "alias": "Nữ hoàng Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/queen-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s13.jpg"
+        },
+        {
+          "id": "tarot-s14",
+          "order": null,
+          "title": "King of Swords",
+          "alias": "Nhà vua Kiếm",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/king-of-swords-y-nghia-la-bai.html",
+          "path": "tarot-s14.jpg"
+        },
+        {
+          "id": "tarot-w01",
+          "order": null,
+          "title": "Ace of Wands",
+          "alias": "Át Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ace-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w01.jpg"
+        },
+        {
+          "id": "tarot-w02",
+          "order": null,
+          "title": "Two of Wands",
+          "alias": "Hai Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/two-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w02.jpg"
+        },
+        {
+          "id": "tarot-w03",
+          "order": null,
+          "title": "Three of Wands",
+          "alias": "Ba Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/three-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w03.jpg"
+        },
+        {
+          "id": "tarot-w04",
+          "order": null,
+          "title": "Four of Wands",
+          "alias": "Bốn Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/four-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w04.jpg"
+        },
+        {
+          "id": "tarot-w05",
+          "order": null,
+          "title": "Five of Wands",
+          "alias": "Năm Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/five-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w05.jpg"
+        },
+        {
+          "id": "tarot-w06",
+          "order": null,
+          "title": "Six of Wands",
+          "alias": "Sáu Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/six-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w06.jpg"
+        },
+        {
+          "id": "tarot-w07",
+          "order": null,
+          "title": "Seven of Wands",
+          "alias": "Bảy Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/seven-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w07.jpg"
+        },
+        {
+          "id": "tarot-w08",
+          "order": null,
+          "title": "Eight of Wands",
+          "alias": "Tám Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/eight-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w08.jpg"
+        },
+        {
+          "id": "tarot-w09",
+          "order": null,
+          "title": "Nine of Wands",
+          "alias": "Chín Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/nine-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w09.jpg"
+        },
+        {
+          "id": "tarot-w10",
+          "order": null,
+          "title": "Ten of Wands",
+          "alias": "Mười Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/ten-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w10.jpg"
+        },
+        {
+          "id": "tarot-w11",
+          "order": null,
+          "title": "Page of Wands",
+          "alias": "Tiểu đồng Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/page-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w11.jpg"
+        },
+        {
+          "id": "tarot-w12",
+          "order": null,
+          "title": "Knight of Wands",
+          "alias": "Hiệp sĩ Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/knight-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w12.jpg"
+        },
+        {
+          "id": "tarot-w13",
+          "order": null,
+          "title": "Queen of Wands",
+          "alias": "Nữ hoàng Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/queen-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w13.jpg"
+        },
+        {
+          "id": "tarot-w14",
+          "order": null,
+          "title": "King of Wands",
+          "alias": "Nhà vua Gậy",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/king-of-wands-y-nghia-la-bai.html",
+          "path": "tarot-w14.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lenormand",
+      "title": "Lenormand",
+      "source": "https://dusitamlinh.blogspot.com/2026/12/36-la-bai-lenormand-bam-vao-tung-la-e.html",
+      "cards": [
+        {
+          "id": "lenormand-01",
+          "order": "01",
+          "title": "Kỵ Sĩ",
+          "alias": "The Rider",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-01-rider-ky-si.html",
+          "path": "lenormand-01.jpg"
+        },
+        {
+          "id": "lenormand-02",
+          "order": "02",
+          "title": "Cỏ Bốn Lá",
+          "alias": "The Clover",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-02-clover-co-bon-la.html",
+          "path": "lenormand-02.jpg"
+        },
+        {
+          "id": "lenormand-03",
+          "order": "03",
+          "title": "Con Tàu",
+          "alias": "The Ship",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-03-ship-con-tau.html",
+          "path": "lenormand-03.jpg"
+        },
+        {
+          "id": "lenormand-04",
+          "order": "04",
+          "title": "Ngôi Nhà",
+          "alias": "The House",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-04-house-ngoi-nha.html",
+          "path": "lenormand-04.jpg"
+        },
+        {
+          "id": "lenormand-05",
+          "order": "05",
+          "title": "Cây Cổ Thụ",
+          "alias": "The Tree",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-05-tree-cay-co-thu.html",
+          "path": "lenormand-05.jpg"
+        },
+        {
+          "id": "lenormand-06",
+          "order": "06",
+          "title": "Đám Mây",
+          "alias": "The Clouds",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-06-clouds-am-may.html",
+          "path": "lenormand-06.jpg"
+        },
+        {
+          "id": "lenormand-07",
+          "order": "07",
+          "title": "Con Rắn",
+          "alias": "The Snake",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-07-snake-con-ran.html",
+          "path": "lenormand-07.jpg"
+        },
+        {
+          "id": "lenormand-08",
+          "order": "08",
+          "title": "Quan Tài",
+          "alias": "The Coffin",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-08-coffin-quan-tai.html",
+          "path": "lenormand-08.jpg"
+        },
+        {
+          "id": "lenormand-09",
+          "order": "09",
+          "title": "Bó Hoa",
+          "alias": "The Bouquet",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-09-bouquet-bo-hoa.html",
+          "path": "lenormand-09.jpg"
+        },
+        {
+          "id": "lenormand-10",
+          "order": "10",
+          "title": "Lưỡi Hái",
+          "alias": "The Scythe",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-10-scythe-luoi-hai.html",
+          "path": "lenormand-10.jpg"
+        },
+        {
+          "id": "lenormand-11",
+          "order": "11",
+          "title": "Cây Roi",
+          "alias": "The Whip",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-11-whip-cay-roi.html",
+          "path": "lenormand-11.jpg"
+        },
+        {
+          "id": "lenormand-12",
+          "order": "12",
+          "title": "Đàn Chim",
+          "alias": "The Birds",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-12-birds-chim.html",
+          "path": "lenormand-12.jpg"
+        },
+        {
+          "id": "lenormand-13",
+          "order": "13",
+          "title": "Đứa Trẻ",
+          "alias": "The Child",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-13-child-ua-tre.html",
+          "path": "lenormand-13.jpg"
+        },
+        {
+          "id": "lenormand-14",
+          "order": "14",
+          "title": "Con Cáo",
+          "alias": "The Fox",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-14-fox-con-cao.html",
+          "path": "lenormand-14.jpg"
+        },
+        {
+          "id": "lenormand-15",
+          "order": "15",
+          "title": "Con Gấu",
+          "alias": "The Bear",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-15-bear-con-gau.html",
+          "path": "lenormand-15.jpg"
+        },
+        {
+          "id": "lenormand-16",
+          "order": "16",
+          "title": "Ngôi Sao",
+          "alias": "The Stars",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-16-stars-ngoi-sao.html",
+          "path": "lenormand-16.jpg"
+        },
+        {
+          "id": "lenormand-17",
+          "order": "17",
+          "title": "Con Cò",
+          "alias": "The Stork",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-17-stork-con-co.html",
+          "path": "lenormand-17.jpg"
+        },
+        {
+          "id": "lenormand-18",
+          "order": "18",
+          "title": "Con Chó",
+          "alias": "The Dog",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-18-dog-con-cho.html",
+          "path": "lenormand-18.jpg"
+        },
+        {
+          "id": "lenormand-19",
+          "order": "19",
+          "title": "Tòa Tháp",
+          "alias": "The Tower",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-19-tower-toa-thap.html",
+          "path": "lenormand-19.jpg"
+        },
+        {
+          "id": "lenormand-20",
+          "order": "20",
+          "title": "Khu Vườn",
+          "alias": "The Garden",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-20-garden-khu-vuon.html",
+          "path": "lenormand-20.jpg"
+        },
+        {
+          "id": "lenormand-21",
+          "order": "21",
+          "title": "Ngọn Núi",
+          "alias": "The Mountain",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-21-mountain-ngon-nui.html",
+          "path": "lenormand-21.jpg"
+        },
+        {
+          "id": "lenormand-22",
+          "order": "22",
+          "title": "Ngã Rẽ",
+          "alias": "The Crossroads",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-22-crossroads-nga-re.html",
+          "path": "lenormand-22.jpg"
+        },
+        {
+          "id": "lenormand-23",
+          "order": "23",
+          "title": "Đàn Chuột",
+          "alias": "The Mice",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-23-mice-chuot.html",
+          "path": "lenormand-23.jpg"
+        },
+        {
+          "id": "lenormand-24",
+          "order": "24",
+          "title": "Trái Tim",
+          "alias": "The Heart",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-24-heart-trai-tim.html",
+          "path": "lenormand-24.jpg"
+        },
+        {
+          "id": "lenormand-25",
+          "order": "25",
+          "title": "Chiếc Nhẫn",
+          "alias": "The Ring",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-25-ring-chiec-nhan.html",
+          "path": "lenormand-25.jpg"
+        },
+        {
+          "id": "lenormand-26",
+          "order": "26",
+          "title": "Cuốn Sách",
+          "alias": "The Book",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-26-book-cuon-sach.html",
+          "path": "lenormand-26.jpg"
+        },
+        {
+          "id": "lenormand-27",
+          "order": "27",
+          "title": "Bức Thư",
+          "alias": "The Letter",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-27-letter-buc-thu.html",
+          "path": "lenormand-27.jpg"
+        },
+        {
+          "id": "lenormand-28",
+          "order": "28",
+          "title": "Người Đàn Ông",
+          "alias": "The Man",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-28-man-nguoi-ong.html",
+          "path": "lenormand-28.jpg"
+        },
+        {
+          "id": "lenormand-29",
+          "order": "29",
+          "title": "Người Phụ Nữ",
+          "alias": "The Woman",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-29-woman-nguoi-phu-nu.html",
+          "path": "lenormand-29.jpg"
+        },
+        {
+          "id": "lenormand-30",
+          "order": "30",
+          "title": "Hoa Bách Hợp",
+          "alias": "The Lilies",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-30-lilies-hoa-bach-hop.html",
+          "path": "lenormand-30.jpg"
+        },
+        {
+          "id": "lenormand-31",
+          "order": "31",
+          "title": "Mặt Trời",
+          "alias": "The Sun",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-31-sun-mat-troi.html",
+          "path": "lenormand-31.jpg"
+        },
+        {
+          "id": "lenormand-32",
+          "order": "32",
+          "title": "Mặt Trăng",
+          "alias": "The Moon",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-32-moon-mat-trang.html",
+          "path": "lenormand-32.jpg"
+        },
+        {
+          "id": "lenormand-33",
+          "order": "33",
+          "title": "Chìa Khóa",
+          "alias": "The Key",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-33-key-chia-khoa.html",
+          "path": "lenormand-33.jpg"
+        },
+        {
+          "id": "lenormand-34",
+          "order": "34",
+          "title": "Đàn Cá",
+          "alias": "The Fish",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-34-fish-ca.html",
+          "path": "lenormand-34.jpg"
+        },
+        {
+          "id": "lenormand-35",
+          "order": "35",
+          "title": "Mỏ Neo",
+          "alias": "The Anchor",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-35-anchor-mo-neo.html",
+          "path": "lenormand-35.jpg"
+        },
+        {
+          "id": "lenormand-36",
+          "order": "36",
+          "title": "Thánh Giá",
+          "alias": "The Cross",
+          "lesson": "https://dusitamlinh.blogspot.com/2026/11/la-36-cross-thanh-gia.html",
+          "path": "lenormand-36.jpg"
+        }
+      ]
+    }
+  ]
+}
